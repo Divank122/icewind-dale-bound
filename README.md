@@ -1,6 +1,6 @@
 # 冰风谷 逐日之旅 · 十镇地图
 
-[进入 Icewind Dale Bound](https://divank122.github.io/icewind-dale-bound/)　**0.2.3**　Divank
+[进入 Icewind Dale Bound](https://divank122.github.io/icewind-dale-bound/)　**0.2.4**　Divank
 
 从布林山德城出发，飞越十镇、三湖和凯恩巨锥。按 **M** 打开全境地图，选择地点后点击「飞往」或「直达」。点击地图空白处可以自定义标记。
 
